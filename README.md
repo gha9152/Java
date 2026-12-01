@@ -3,3 +3,4 @@
 - NoteApp
 - RecyclerViewFiveInterfaces
 - NetworkReceiver
+- SharedPrefApp
